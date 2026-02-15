@@ -1,0 +1,8 @@
+Análisis del problema
+
+El problema es que la empresa de seguros TK-U realiza las cotizaciones de manera manual, 
+lo cual provoca atrasos y pérdidas de clientes porque este proceso toma demasiado tiempo. 
+La solución es implementar un cotizador automático que calcule el precio del seguro 
+aplicando recargos según la edad del asegurado, su estado civil, la edad del cónyuge 
+y la cantidad de hijos que posea. El objetivo es automatizar el proceso para que sea más rápido y eficiente, 
+permitiendo atender a un mayor número de clientes y mejorar la calidad del servicio.

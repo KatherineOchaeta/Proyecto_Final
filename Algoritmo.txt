@@ -1,0 +1,22 @@
+Algorito 
+
+1. Mostrar los mensajes de bienvenida.
+2. Pedir nombre del asegurado.
+3. Pedir edad del asegurado (validar que sea un número).
+4. Si es menor de 18 → mostrar mensaje y terminar el programa.
+5. Si es mayor o igual a 18 → continuar.
+6. Preguntar si está casado.
+7. Si responde “sí” → pedir edad del cónyuge (validar que sea número).
+8. Si responde “no” → continuar.
+9. Preguntar si tiene hijos.
+10. Si responde “sí” → pedir cantidad de hijos (validar que sea número).
+11. Si responde “no” → continuar.
+12. Inicializar variables de edad del cónyuge y cantidad de hijos en 0 si no aplica.
+13. Calcular recargo por edad del asegurado.
+14. Calcular recargo por edad del cónyuge (si aplica).
+15. Calcular recargo por hijos (si aplica).
+16. Sumar recargos al precio base.
+17. Mostrar mensajes finales:
+-Nombre del asegurado.
+-Recargo total.
+-Precio final del seguro
